@@ -44,7 +44,7 @@
             border-bottom:1px solid rgba(255,0,68,.13);
         }
         .nav-logo { display:flex;align-items:center;gap:11px;text-decoration:none; flex-shrink:0; }
-        .nav-logo img { display:none; }
+        .nav-logo img { height:34px;filter:drop-shadow(0 0 9px var(--red)); }
         .nav-logo span {
             font-family:'Rajdhani',sans-serif;font-size:21px;font-weight:700;
             letter-spacing:4px;text-transform:uppercase;
@@ -151,6 +151,13 @@
         .step strong { display:block;font-family:'Rajdhani',sans-serif;font-size:16px;text-transform:uppercase;margin-bottom:5px; }
         .step p { font-size:12px;line-height:1.5;opacity:.58; }
 
+        .glass-title { display:flex;align-items:center;gap:14px;margin-bottom:24px; }
+        .glass-icon { width:44px;height:44px;border-radius:10px;font-size:20px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(255,0,68,.18),rgba(136,0,255,.18));border:1px solid rgba(255,0,68,.2); }
+        .highlights { display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px; }
+        .hl { background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:18px 20px; }
+        .hl-val { font-family:'Rajdhani',sans-serif;font-size:28px;font-weight:700;line-height:1;background:linear-gradient(135deg,var(--red),var(--purple));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent; }
+        .hl-lbl { font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:.4;margin-top:7px; }
+
         @media(max-width:820px){
             nav { padding:0 18px; }
             .nav-links { display:none; }
@@ -183,6 +190,7 @@
 
 <nav>
     <a href="index.html" class="nav-logo">
+        <img src="images/logo-mistralv2.png" alt="Mistral">
         <span>Mistral</span>
     </a>
     <ul class="nav-links">
@@ -213,111 +221,55 @@
 <div class="sep"></div>
 
 <div class="container">
-    <div class="intro-grid">
-        <div class="glass">
-            <h2>Notre objectif en TSS</h2>
-            <div class="body-text">
-                <p>Les <strong>Top Squad Squadrons</strong> sont les compétitions majeures réservées aux escadrons de War Thunder. Elles permettent aux équipes de s'affronter dans plusieurs modes et d'obtenir une place dans les ligues les plus reconnues.</p>
-                <p>Avec Mistral, notre but est de construire une équipe régulière, disciplinée et soudée : progresser ensemble, performer lors des phases de qualification et représenter dignement notre escadron dans les tournois.</p>
-            </div>
-            <ul class="goal-list">
-                <li>Former des compositions solides en avion, chars et mixed.</li>
-                <li>Développer une communication rapide et fiable en match.</li>
-                <li>Accéder à chaque ligue majeure et viser la Pro League.</li>
-                <li>Donner à chaque membre l'occasion de progresser en compétition.</li>
-            </ul>
+    <!-- QU'EST-CE QUE LA TSS -->
+    <div class="glass">
+        <div class="glass-title">
+            <div class="glass-icon">🏆</div>
+            <h2>Qu'est-ce que la TSS ?</h2>
         </div>
 
-        <div class="glass">
-            <h2>Ce que nous cherchons à gagner</h2>
-            <div class="gain-grid">
-                <div class="gain">
-                    <div class="gain-num">01</div>
-                    <h3>Prestige</h3>
-                    <p>Faire reconnaître Mistral comme un escadron francophone sérieux et compétitif.</p>
-                </div>
-                <div class="gain">
-                    <div class="gain-num">02</div>
-                    <h3>Progression</h3>
-                    <p>Améliorer la stratégie, la coordination et le niveau individuel de chaque joueur.</p>
-                </div>
-                <div class="gain">
-                    <div class="gain-num">03</div>
-                    <h3>Récompenses</h3>
-                    <p>Obtenir les récompenses du tournoi attribuées par War Thunder selon les classements et les ligues.</p>
-                </div>
-            </div>
+        <div class="highlights">
+            <div class="hl"><div class="hl-val">6</div><div class="hl-lbl">Tournois majeurs</div></div>
+            <div class="hl"><div class="hl-val">3</div><div class="hl-lbl">Modes de jeu</div></div>
+            <div class="hl"><div class="hl-val">2 ligues</div><div class="hl-lbl">Challenger &amp; Pro</div></div>
+            <div class="hl"><div class="hl-val">Mistral</div><div class="hl-lbl">Notre objectif</div></div>
+        </div>
+
+        <div class="body-text">
+            <p>Les <strong>Top Squad Squadrons</strong> sont les compétitions majeures réservées aux escadrons de War Thunder. Elles permettent aux équipes de s'affronter en <strong>Air, Tank et Mixed</strong> afin d'obtenir une place dans les ligues Challenger ou Pro.</p>
+            <p>Avec Mistral, notre objectif est de former une escadrille régulière, disciplinée et soudée : progresser ensemble, performer lors des qualifications et représenter notre escadron aux plus hautes divisions.</p>
         </div>
     </div>
 
-    <div class="tournament-head">
-        <h2>Les 6 tournois majeurs</h2>
-        <span>Challenger League · Pro League · Air · Mixed · Tank</span>
-    </div>
-
-    <div class="tournaments">
-        <div class="tournament">
-            <div class="tournament-top"><div class="tournament-badge">Challenger League</div><div class="tournament-mode">✈️ Air</div></div>
-            <h3>Challenger League — Air</h3>
-            <p>Compétition aérienne destinée à intégrer les escadrons aux qualifications Challenger. Notre objectif : sélectionner une escadrille fiable et maîtriser les rotations aériennes.</p>
+    <!-- LES SIX TOURNOIS -->
+    <div class="glass">
+        <div class="glass-title">
+            <div class="glass-icon">⚔️</div>
+            <h2>Les 6 tournois majeurs</h2>
         </div>
 
-        <div class="tournament">
-            <div class="tournament-top"><div class="tournament-badge">Pro League</div><div class="tournament-mode">✈️ Air</div></div>
-            <h3>Pro League — Air</h3>
-            <p>La plus haute division aérienne. Nous cherchons à atteindre ce niveau grâce à l'entraînement, les compositions optimales et la coordination en escadrille.</p>
-        </div>
-
-        <div class="tournament">
-            <div class="tournament-top"><div class="tournament-badge">Challenger League</div><div class="tournament-mode">🛡️ Tank</div></div>
-            <h3>Challenger League — Tank</h3>
-            <p>Tournoi blindé des qualifications Challenger. Notre objectif est de construire une liste complémentaire, avec soutien, flanc et antichar organisés.</p>
-        </div>
-
-        <div class="tournament">
-            <div class="tournament-top"><div class="tournament-badge">Pro League</div><div class="tournament-mode">🛡️ Tank</div></div>
-            <h3>Pro League — Tank</h3>
-            <p>Division blindée d'élite. Mistral vise à monter en performance pour gagner sa place et résister face aux meilleurs escadrons.</p>
-        </div>
-
-        <div class="tournament">
-            <div class="tournament-top"><div class="tournament-badge">Challenger League</div><div class="tournament-mode">⚔️ Mixed</div></div>
-            <h3>Challenger League — Mixed</h3>
-            <p>Format combinant les différentes compétences de l'équipe. Notre objectif est d'identifier les meilleurs spécialistes aériens, blindés et mixtes.</p>
-        </div>
-
-        <div class="tournament">
-            <div class="tournament-top"><div class="tournament-badge">Pro League</div><div class="tournament-mode">⚔️ Mixed</div></div>
-            <h3>Pro League — Mixed</h3>
-            <p>La compétition Mixed au plus haut niveau. Elle représente notre ambition finale : qualifier Mistral grâce à une équipe polyvalente parfaitement coordonnée.</p>
+        <div class="tournaments">
+            <div class="tournament"><div class="tournament-top"><div class="tournament-badge">Challenger League</div><div class="tournament-mode">✈️ Air</div></div><h3>Challenger League — Air</h3><p>Former une escadrille aérienne fiable et maîtriser les rotations pour intégrer les qualifications Challenger.</p></div>
+            <div class="tournament"><div class="tournament-top"><div class="tournament-badge">Pro League</div><div class="tournament-mode">✈️ Air</div></div><h3>Pro League — Air</h3><p>Atteindre la division aérienne d'élite grâce à l'entraînement, aux compositions et à la coordination en escadrille.</p></div>
+            <div class="tournament"><div class="tournament-top"><div class="tournament-badge">Challenger League</div><div class="tournament-mode">🛡️ Tank</div></div><h3>Challenger League — Tank</h3><p>Construire une liste blindée complémentaire avec des rôles précis : soutien, flanc, antichar et couverture.</p></div>
+            <div class="tournament"><div class="tournament-top"><div class="tournament-badge">Pro League</div><div class="tournament-mode">🛡️ Tank</div></div><h3>Pro League — Tank</h3><p>Monter en performance dans la division blindée d'élite et résister face aux meilleurs escadrons.</p></div>
+            <div class="tournament"><div class="tournament-top"><div class="tournament-badge">Challenger League</div><div class="tournament-mode">⚔️ Mixed</div></div><h3>Challenger League — Mixed</h3><p>Identifier les meilleurs spécialistes aérien et terrestre pour former une équipe polyvalente et organisée.</p></div>
+            <div class="tournament"><div class="tournament-top"><div class="tournament-badge">Pro League</div><div class="tournament-mode">⚔️ Mixed</div></div><h3>Pro League — Mixed</h3><p>Représenter Mistral au plus haut niveau grâce à une équipe Mixed parfaitement coordonnée.</p></div>
         </div>
     </div>
 
-    <div class="tournament-head">
-        <h2>Notre parcours de qualification</h2>
-        <span>Une méthode pour monter en division</span>
-    </div>
+    <!-- QUALIFICATION -->
+    <div class="glass">
+        <div class="glass-title">
+            <div class="glass-icon">🎯</div>
+            <h2>Notre parcours de qualification</h2>
+        </div>
 
-    <div class="roadmap">
-        <div class="step">
-            <span class="step-no">01</span>
-            <strong>Recruter</strong>
-            <p>Regrouper des joueurs actifs, réguliers et disponibles pour les entraînements et matchs.</p>
-        </div>
-        <div class="step">
-            <span class="step-no">02</span>
-            <strong>S'entraîner</strong>
-            <p>Travailler les phases d'ouverture, les changements de véhicule, les rotations et la communication.</p>
-        </div>
-        <div class="step">
-            <span class="step-no">03</span>
-            <strong>Se qualifier</strong>
-            <p>Participer aux phases requises et accumuler les résultats nécessaires dans chaque mode de tournoi.</p>
-        </div>
-        <div class="step">
-            <span class="step-no">04</span>
-            <strong>Monter en ligue</strong>
-            <p>Passer de Challenger vers Pro afin de viser les meilleurs classements et les plus grandes récompenses.</p>
+        <div class="roadmap">
+            <div class="step"><span class="step-no">01</span><strong>Recruter</strong><p>Regrouper des joueurs actifs, réguliers et disponibles pour les entraînements.</p></div>
+            <div class="step"><span class="step-no">02</span><strong>S'entraîner</strong><p>Travailler les rotations, les véhicules, les objectifs et la communication.</p></div>
+            <div class="step"><span class="step-no">03</span><strong>Se qualifier</strong><p>Accumuler les résultats nécessaires dans les modes de tournoi concernés.</p></div>
+            <div class="step"><span class="step-no">04</span><strong>Monter en ligue</strong><p>Passer de Challenger à Pro et viser les meilleures divisions.</p></div>
         </div>
     </div>
 </div>
